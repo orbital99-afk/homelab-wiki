@@ -25,7 +25,7 @@ The Library now includes:
 - known goblins
 - backup and disaster recovery notes
 
-> **Publication status:** The automatic repository-to-Wiki.js sync is currently disabled. Git remains the source of truth, but newly committed documentation awaits manual import or restoration of the sync path before it becomes visible in Wiki.js.
+> **Publication status:** Automatic Git synchronisation with Wiki.js is enabled. GitHub remains the source of truth. The earlier zombie-process issue has been resolved; confirm sync health after publishing changes.
 
 The project is no longer merely accumulating pages. It is also preserving the distinction between what happened, what was attempted, and what remains uncertain.
 
@@ -33,6 +33,7 @@ The project is no longer merely accumulating pages. It is also preserving the di
 
 Completed operation pages currently present:
 
+- [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit)
 - [Operation Is Reese Being Slowly Baked?](/Operations/Operation-is-Reese-being-slowly-baked)
 - [Operation The Fan Was Fine, Ubuntu Was Just Vibes](/Operations/Operation-the-fan-was-fine-ubuntu-was-just-vibes)
 - [Operation The Router Has Decided Who Deserves Bandwidth](/Operations/Operation-the-router-has-decided-who-deserves-bandwidth)

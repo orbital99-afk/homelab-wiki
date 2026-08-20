@@ -30,6 +30,7 @@ Recovered fragments and uncertain details belong in the [Recovered Operations In
 
 ## Completed Operations
 
+- [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit) — converted retired telephone Cat5 into tested structured gigabit distribution
 - Operation One Does Not Simply Move Plex
 - [Operation is Reese being slowly baked?](/Operations/Operation-is-Reese-being-slowly-baked)
 - [Operation The Fan Was Fine, Ubuntu Was Just Vibes](/Operations/Operation-the-fan-was-fine-ubuntu-was-just-vibes)

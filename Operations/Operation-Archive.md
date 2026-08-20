@@ -26,6 +26,7 @@ These operations have a dedicated page or case file containing useful evidence.
 
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
+| [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit) | Completed | Physical network and house cabling | Repurposed retired telephone Cat5, moved the main router to the garage, delivered dedicated gigabit feeds, and resolved a Wi-Fi-to-wired mDNS failure caused by IGMP Snooping. | No |
 | [Operation Copycat Deluge](/Seedbox/Operation-Copycat-Deluge) | Active / documented | Seedbox and media acquisition | Evaluates Deluge alongside the existing rTorrent workflow and tests category-aware export automation. | No |
 | [Operation Is Reese Being Slowly Baked?](/Operations/Operation-is-Reese-being-slowly-baked) | Completed; monitoring continues | Reese and cupboard environment | Investigated Reese's thermal conditions and established ongoing environmental monitoring. | No |
 | [Operation The Fan Was Fine, Ubuntu Was Just Vibes](/Operations/Operation-the-fan-was-fine-ubuntu-was-just-vibes) | Completed | Reese thermal management | Reopened the thermal investigation after CPU temperatures exceeded 100°C, identified the missing Apple-specific fan-control layer under Ubuntu, and restored stable temperatures with macfanctld. | No |

@@ -12,29 +12,40 @@ dateCreated: 2026-07-15T00:00:00.000Z
 
 ## Physical Layout
 
-The ASUS TUF-AX5400 is the primary router. ZenWiFi XD4 access points extend wireless coverage using wired backhaul, avoiding the traditional ritual of sacrificing half the bandwidth to mesh traffic.
+The ASUS TUF-AX5400 is the primary router and now lives in the garage. A repurposed Cat5 telephone run carries the ONT connection to the router WAN, while router LAN feeds the house cabling through a 12-port keystone patch panel. The office, lounge, and spare room each receive a dedicated gigabit feed and use a small local switch for device distribution. Other useful or reserve runs terminate at the patch panel.
 
-Unmanaged switches provide local Ethernet distribution in:
+ZenWiFi XD4 access points remain in use for AiMesh coverage, with one node relocated to the office after the router move.
+
+Unmanaged gigabit switches provide local Ethernet distribution in:
 
 - Office
-- Bedroom
-- Garage
 - Lounge
+- Spare room
 
-Reese, the 2012 Mac mini and primary application host, lives in the garage cupboard. Fusco is the Synology NAS and provides storage and media shares to Reese.
+The retired telephone cabling was terminated using T568A and verified with a cable tester. The completed work and commissioning results are recorded in [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit).
+
+Reese, the 2012 Mac mini and primary application host, lives in the garage cupboard. Fusco is the Synology NAS and provides storage and media shares to Reese. ASUS IGMP Snooping is disabled because it interfered with Wi-Fi-to-wired mDNS discovery in the current topology.
 
 ## Logical Layout
 
 ```text
 Internet
    |
-ASUS TUF-AX5400
+  ONT
    |
-   +-- ZenWiFi XD4 access points (wired backhaul)
-   +-- Office / Bedroom / Garage / Lounge switches
-                         |
-                         +-- Reese (applications)
-                         +-- Fusco (storage)
+   | repurposed Cat5 run
+   |
+ASUS TUF-AX5400 (garage)
+   |
+   +-- patch panel -> office feed -> office switch
+   +-- patch panel -> lounge feed -> lounge switch
+   +-- patch panel -> spare-room feed -> spare-room switch
+   +-- patch panel -> other useful / reserve runs
+   +-- AiMesh nodes
+   +-- garage systems
+          |
+          +-- Reese (applications)
+          +-- Fusco (storage)
 ```
 
 Elias (Tailscale) provides private remote access for authorised devices. It is the preferred route into the homelab; do not expose a service publicly merely because typing a VPN command felt inconvenient.
