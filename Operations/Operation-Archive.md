@@ -27,24 +27,24 @@ These operations have a dedicated page or case file containing useful evidence.
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
 | [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit) | Completed | Physical network and house cabling | Repurposed retired telephone Cat5, moved the main router to the garage, delivered dedicated gigabit feeds, and resolved a Wi-Fi-to-wired mDNS failure caused by IGMP Snooping. | No |
-| [Operation Copycat Deluge](/Seedbox/Operation-Copycat-Deluge) | Active / documented | Seedbox and media acquisition | Evaluates Deluge alongside the existing rTorrent workflow and tests category-aware export automation. | No |
-| [Operation Is Reese Being Slowly Baked?](/Operations/Operation-is-Reese-being-slowly-baked) | Completed; monitoring continues | Reese and cupboard environment | Investigated Reese's thermal conditions and established ongoing environmental monitoring. | No |
+| [Operation Copycat Deluge](/Seedbox/Operation-Copycat-Deluge) | Completed | Seedbox and media acquisition | Evaluated Deluge alongside the existing rTorrent workflow and completed category-aware export automation testing. | No |
+| [Operation Is Reese Being Slowly Baked?](/Operations/Operation-is-Reese-being-slowly-baked) | Completed | Reese and cupboard environment | Investigated Reese's thermal conditions and established ongoing environmental monitoring. Monitoring continues. | No |
 | [Operation The Fan Was Fine, Ubuntu Was Just Vibes](/Operations/Operation-the-fan-was-fine-ubuntu-was-just-vibes) | Completed | Reese thermal management | Reopened the thermal investigation after CPU temperatures exceeded 100°C, identified the missing Apple-specific fan-control layer under Ubuntu, and restored stable temperatures with macfanctld. | No |
 | [Operation The Router Has Decided Who Deserves Bandwidth](/Operations/Operation-the-router-has-decided-who-deserves-bandwidth) | Completed | Router QoS and network performance | Documented the QoS incident where enabling the feature reduced throughput and disabling it restored performance, with the router becoming an overworked packet bureaucracy. | No |
 | [Operation Spinny Rust Prison Break](/Operations/Operation-spinny-rust-prison-break) | Completed | Reese storage and migration | Retired Reese's old spinning disk and enabled the SSD-era migration work that followed. | No |
 | [Operation Build The Library](/Operations/Build-the-library) | Completed | The Library | Established Wiki.js and PostgreSQL on Reese as the homelab documentation system. | No |
 | [Operation Electrons Are A Privilege, Not A Right](/Operations/Operation-electrons-are-a-privilege-not-a-right) | Completed | Bear and power monitoring | Connected Bear to Reese through NUT and integrated UPS health with Prometheus, Grafana, HealthMonitor, and ntfy. | No |
 | [Operation Morning Existential Crisis Report](/Operations/Operation-morning-existential-crisis-report) | Completed | HealthMonitor and daily reporting | Created the automated daily homelab health report, corrected its cron path, and added ZIP retention, email, and ntfy delivery. | No |
-| [Operation Creepy Van Network](/Operations/Operation-creepy-van-network) | Completed; follow-up planned | Tailscale and remote access | Established secure tailnet access and MagicDNS without public exposure; VPN-on-Demand testing and broader friendly-name integration remain planned. | No |
-| [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) | Active foundation completed | Friendly service naming | Established the documented DNS-plus-reverse-proxy model for replacing routine host-and-port navigation; implementation and validation remain active. | No |
-| [Operation Reception Desk](/Operations/Operation-reception-desk) | Active foundation completed; refinement ongoing | Caddy and service routing | Established Caddy's intended reception role and separated DNS, Tailscale transport, and hostname-based backend routing; deployment and per-route validation remain active or planned. | No |
+| [Operation Creepy Van Network](/Operations/Operation-creepy-van-network) | Completed | Tailscale and remote access | Established secure tailnet access and MagicDNS without public exposure; VPN-on-Demand testing and broader friendly-name integration remain planned as follow-up. | No |
+| [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) | Active | Friendly service naming | Established the documented DNS-plus-reverse-proxy model for replacing routine host-and-port navigation; the foundation is complete, while implementation and validation remain active. | No |
+| [Operation Reception Desk](/Operations/Operation-reception-desk) | Active | Caddy and service routing | Established Caddy's intended reception role and separated DNS, Tailscale transport, and hostname-based backend routing; the foundation is complete, while deployment and per-route validation remain active or planned. | No |
 | [Operation Fusco, Open The Damn Door](/Operations/Operation-fusco-open-the-damn-door) | Completed | Fusco storage and SMB mounts | Configured reliable CIFS mounts on Reese so Plex, the Arr stack, backups, and other services could use consistent storage paths. | No |
-| [Operation Preventative Existential Crisis](/Operations/Operation-preventative-existential-crisis) | Completed and recurring | Weekly homelab maintenance | Established the recurring review of updates, containers, storage, Bear, backups, notifications, and core service health. | No |
+| [Operation Preventative Existential Crisis](/Operations/Operation-preventative-existential-crisis) | Completed | Weekly homelab maintenance | Established the recurring review of updates, containers, storage, Bear, backups, notifications, and core service health. The operation is recurring. | No |
 | [Operation Why Is My 1080p Radarr Hoarding 4K Movies](/Operations/Operation-why-is-my-1080p-radarr-hoarding-4k-movies) | Completed | Media request routing and Radarr quality profiles | Documented the Seerr request override that routed a movie into Radarr1080 with an Ultra-HD profile and required reassignment to Radarr4K. | No |
 | [Operation One Does Not Simply Migrate Plex](/Operations/Operation-one-does-not-simply-migrate-plex) | Completed | Plex migration from Fusco to Reese | Documented the migration of Plex to Reese, including preparation, backups, path and mount checks, validation, and the unexpectedly easy handover. | No |
-| [Operation I Swear We Automated This](/Operations/Operation-i-swear-we-automated-this) | Completed; recurring lessons | Monitoring stack persistence and automation | Documented the move from manually started monitoring components to persistent systemd-managed services, with reboot validation and recurring automation lessons. | No |
-| [Operation: The Thirty-Six-Hour Goal That Was Scored, Rescinded, Scored Again, and Eventually Entered Library Folklore](/Operations/Operation-the-thirty-six-hour-goal) | Completed; goal stands | Backups and HealthMonitor | Replaced a roughly 36,000-file, 19GB off-site sync with one approximately 1.2GB weekly archive, added truthful HealthMonitor reporting, and survived a thirty-six-hour goal review. | No |
-| [Operation Copycat: The Whitespace Assassin & The Rain Dance Tunnel](/Case-files/Whitespace) | Resolved case file | Seedbox automation | Investigated whitespace and script behaviour encountered during Operation Copycat Deluge. | No |
+| [Operation I Swear We Automated This](/Operations/Operation-i-swear-we-automated-this) | Completed | Monitoring stack persistence and automation | Documented the move from manually started monitoring components to persistent systemd-managed services, with reboot validation and recurring automation lessons. | No |
+| [Operation: The Thirty-Six-Hour Goal That Was Scored, Rescinded, Scored Again, and Eventually Entered Library Folklore](/Operations/Operation-the-thirty-six-hour-goal) | Completed | Backups and HealthMonitor | Replaced a roughly 36,000-file, 19GB off-site sync with one approximately 1.2GB weekly archive, added truthful HealthMonitor reporting, and survived a thirty-six-hour goal review; the goal stands. | No |
+| [Operation Copycat: The Whitespace Assassin & The Rain Dance Tunnel](/Case-files/Whitespace) | Completed | Seedbox automation | Resolved case file investigating whitespace and script behaviour encountered during Operation Copycat Deluge. | No |
 
 ## Recovered From Memory
 
@@ -52,9 +52,11 @@ These names survive in overview pages, Ancient Texts, or operation references, b
 
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
-| Operation SSD Rebirth | Completed / recovered name | Reese storage | Follow-on work enabled by Spinny Rust Prison Break; the surviving name indicates Reese's SSD transition. | Yes |
-| Operation Get In Loser, We're Migrating | Completed / recovered name | Reese migration | Historical migration operation referenced by Reese's overview and the storage operation legacy. | Yes |
-| Operation One Does Not Simply Move Plex | Completed / recovered name | Plex migration | Historical Plex migration whose title correctly suggests paths, databases, and consequences were involved. | Yes |
+| Operation SSD Rebirth | Completed | Reese storage | Recovered name for follow-on work enabled by Spinny Rust Prison Break; the surviving name indicates Reese's SSD transition. | Yes |
+| Operation Get In Loser, We're Migrating | Completed | Reese migration | Recovered historical migration operation referenced by Reese's overview and the storage operation legacy. | Yes |
+| [Operation One Does Not Simply Move Plex](/Operations/Operation-one-does-not-simply-migrate-plex) | Completed | Plex migration | Historical alias for Operation One Does Not Simply Migrate Plex; see the canonical full record. | No; see canonical record |
+| Operation Bring Root Inside The Machine | Referenced | Unknown | Recovered operation name; no reliable technical details are established. | Yes |
+| Operation DNS Shenanigans | Referenced | DNS and network | Recovered operation name; no reliable incident details are established. | Yes |
 
 ## Referenced But Not Yet Filed
 
@@ -62,7 +64,8 @@ These operations have useful context elsewhere in The Library but still deserve 
 
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
-| Operation Environmental Reconnaissance | Active / ongoing observation | Reese and cupboard environment | Follow-on to the baking investigation for seasonal trends, alerting, and possible cooling decisions. | Yes |
+| Operation Environmental Reconnaissance | Active | Reese and cupboard environment | Ongoing follow-on to the baking investigation for seasonal trends, alerting, and possible cooling decisions. | Yes |
+| Operation Cupboard Wind Tunnel | Completed | Cupboard cooling and environmental control | Completed cupboard cooling and environmental-control operation involving the Arduino UNO R4 WiFi fan controller; the dedicated operation record has not been recovered. | Yes |
 
 ## Future Operations
 
@@ -70,10 +73,10 @@ These are candidates from the Future Projects desk. Finch has not necessarily si
 
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
-| Future Plex Migration | Proposed | Plex and media services | Plan the next Plex migration before any service or path is moved. | Yes, when approved |
-| Smart Cupboard Cooling | Proposed | Reese and cupboard environment | Investigate cooling or airflow automation using collected environmental evidence. | Yes, when approved |
-| Local AI Expansion | Proposed | Local compute and assistance | Evaluate additional local AI capability without pretending Reese has infinite resources. | Yes, when approved |
-| Additional Monitoring | Proposed | Monitoring | Extend useful coverage where a clear signal, response, and owner exist. More graphs alone do not constitute preparedness. | Yes, when approved |
+| Future Plex Migration | Planned | Plex and media services | Proposed plan for the next Plex migration before any service or path is moved. | Yes, when approved |
+| Smart Cupboard Cooling | Planned | Reese and cupboard environment | Proposed investigation of cooling or airflow automation using collected environmental evidence. | Yes, when approved |
+| Local AI Expansion | Planned | Local compute and assistance | Proposed evaluation of additional local AI capability without pretending Reese has infinite resources. | Yes, when approved |
+| Additional Monitoring | Planned | Monitoring | Proposed extension of useful coverage where a clear signal, response, and owner exist. More graphs alone do not constitute preparedness. | Yes, when approved |
 
 ## Possible Committee Fabrications
 
@@ -81,7 +84,7 @@ These names currently exist as title cards inside practical runbooks. They are v
 
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
-| [Operation Aluminium Crab Down](/Operations/Disaster-Recovery-Reese-Dies) | Emergency runbook title | Reese disaster recovery | Recovery plan for rebuilding Reese from backup on replacement hardware. | No; use the runbook |
+| [Operation Aluminium Crab Down](/Operations/Disaster-Recovery-Reese-Dies) | Referenced | Reese disaster recovery | Emergency runbook title for a recovery plan to rebuild Reese from backup on replacement hardware. | No; use the runbook |
 
 ---
 

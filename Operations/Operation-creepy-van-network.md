@@ -162,5 +162,5 @@ This operation was renewed for another season after investigators confirmed that
 - [Network Map](/Infrastructure/Network-Map)
 - [Tailscale Runbook](/Runbooks/Tailscale)
 - [Canon](/Canon)
-- Operation No More Colon Crimes — planned operation page; link when created
-- Operation Reception Desk — planned operation page; link when created
+- [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes)
+- [Operation Reception Desk](/Operations/Operation-reception-desk)

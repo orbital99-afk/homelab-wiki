@@ -548,7 +548,7 @@ Reason: Constructed an extensive conspiracy board before checking the obvious so
 ## Follow-On Operations
 
 - [Operation Is Reese Being Slowly Baked?](/Operations/Operation-is-Reese-being-slowly-baked)
-- [Operation Environmental Reconnaissance](/Operations/Operation-is-Reese-being-slowly-baked)
+- [Operation Environmental Reconnaissance](/Operations/Operation-Archive) — dedicated page pending
 - ongoing Grafana temperature monitoring
 - monitoring fan RPM
 - monitoring CPU and SSD temperature

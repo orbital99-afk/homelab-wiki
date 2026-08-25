@@ -24,14 +24,13 @@ Recovered fragments and uncertain details belong in the [Recovered Operations In
 ## Active Operations
 
 - Operation Environmental Reconnaissance
-- Operation Copycat Deluge
 - [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) — naming foundation documented; DNS and route rollout ongoing
 - [Operation Reception Desk](/Operations/Operation-reception-desk) — reverse-proxy architecture documented; deployment and validation refinement ongoing
 
 ## Completed Operations
 
 - [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit) — converted retired telephone Cat5 into tested structured gigabit distribution
-- Operation One Does Not Simply Move Plex
+- [Operation One Does Not Simply Move Plex](/Operations/Operation-one-does-not-simply-migrate-plex) — historical alias for the canonical record
 - [Operation is Reese being slowly baked?](/Operations/Operation-is-Reese-being-slowly-baked)
 - [Operation The Fan Was Fine, Ubuntu Was Just Vibes](/Operations/Operation-the-fan-was-fine-ubuntu-was-just-vibes)
 - [Operation The Router Has Decided Who Deserves Bandwidth](/Operations/Operation-the-router-has-decided-who-deserves-bandwidth)

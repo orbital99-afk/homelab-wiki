@@ -246,7 +246,7 @@ Operation Spinny Rust Prison Break directly enabled:
 
 - Operation SSD Rebirth
 - Operation Get In Loser, We're Migrating
-- Operation One Does Not Simply Move Plex
+- [Operation One Does Not Simply Move Plex](/Operations/Operation-one-does-not-simply-migrate-plex) — historical alias for the canonical record
 - Operation Build The Library
 
 Without this operation, Reese would still be serving a life sentence in Old Rust Prison.

@@ -14,7 +14,6 @@ Ideas, proposals, and projects under consideration.
 
 ## Candidates
 
-- Operation Copycat Deluge
 - Future Plex Migration
 - Smart Cupboard Cooling
 - Local AI Expansion

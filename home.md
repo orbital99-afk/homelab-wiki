@@ -40,8 +40,6 @@ Welcome to The Library. The Library exists because Future Daniel deserves better
 
 ### Current Operations
 
-- Operation Copycat Deluge
-- Operation One Does Not Simply Move Plex
 - Operation Is Reese Being Slowly Baked?
 - Operation Spinny Rust Prison Break
 

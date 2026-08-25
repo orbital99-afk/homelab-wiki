@@ -189,7 +189,7 @@ Metrics collected:
 - Operation Spinny Rust Prison Break
 - Operation SSD Rebirth
 - Operation Get In Loser, We're Migrating
-- Operation One Does Not Simply Move Plex
+- [Operation One Does Not Simply Move Plex](/Operations/Operation-one-does-not-simply-migrate-plex) — historical alias for the canonical record
 - Operation Is Reese Being Slowly Baked?
 - Operation Electrons Are A Privilege, Not A Right
 - Operation Build The Library
