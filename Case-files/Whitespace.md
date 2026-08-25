@@ -1,9 +1,9 @@
 ---
-title: Operation Copycat: The Whitespace Assassin
+title: "Operation Copycat: The Whitespace Assassin"
 description: Infrastructure Incident
 published: true
 date: 2026-07-15T05:35:34.814Z
-tags: 
+tags:
 editor: markdown
 dateCreated: 2026-06-13T00:56:39.373Z
 ---
