@@ -16,6 +16,22 @@ dateCreated: 2026-07-16T00:00:00.000Z
 
 Planned / Active / Completed / Retired
 
+## Operation Date
+
+YYYY-MM-DD
+
+## Completed
+
+YYYY-MM-DD / Not completed
+
+## Recurring
+
+Yes / No
+
+## Follow-up
+
+None / Describe the remaining or planned work.
+
 ## Mission Brief
 
 Why the operation existed.

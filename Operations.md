@@ -10,7 +10,7 @@ dateCreated: 2026-06-10T11:50:05.964Z
 
 # Operations
 
-The official archive of completed and ongoing homelab operations.
+Navigation for completed and ongoing homelab operations. The [Operation Archive](/Operations/Operation-Archive) is the authoritative lifecycle register and source of truth for operation status and section placement.
 
 For the full register—including recovered names, future missions, and matters of disputed committee provenance—see the [Operation Archive](/Operations/Operation-Archive).
 
