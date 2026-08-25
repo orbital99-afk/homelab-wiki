@@ -27,6 +27,7 @@ These operations have a dedicated page or case file containing useful evidence.
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
 | [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit) | Completed | Physical network and house cabling | Repurposed retired telephone Cat5, moved the main router to the garage, delivered dedicated gigabit feeds, and resolved a Wi-Fi-to-wired mDNS failure caused by IGMP Snooping. | No |
+| [Operation Cupboard Wind Tunnel](/Operations/Operation-cupboard-wind-tunnel) | Completed | Cupboard cooling and environmental control | Built and installed proportional, failsafe cupboard cooling around an Arduino UNO R4 WiFi fan controller, with temperature telemetry and later Wi-Fi reliability follow-up. | No |
 | [Operation Copycat Deluge](/Seedbox/Operation-Copycat-Deluge) | Completed | Seedbox and media acquisition | Evaluated Deluge alongside the existing rTorrent workflow and completed category-aware export automation testing. | No |
 | [Operation Is Reese Being Slowly Baked?](/Operations/Operation-is-Reese-being-slowly-baked) | Completed | Reese and cupboard environment | Investigated Reese's thermal conditions and established ongoing environmental monitoring. Monitoring continues. | No |
 | [Operation The Fan Was Fine, Ubuntu Was Just Vibes](/Operations/Operation-the-fan-was-fine-ubuntu-was-just-vibes) | Completed | Reese thermal management | Reopened the thermal investigation after CPU temperatures exceeded 100°C, identified the missing Apple-specific fan-control layer under Ubuntu, and restored stable temperatures with macfanctld. | No |
@@ -65,7 +66,6 @@ These operations have useful context elsewhere in The Library but still deserve 
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
 | Operation Environmental Reconnaissance | Active | Reese and cupboard environment | Ongoing follow-on to the baking investigation for seasonal trends, alerting, and possible cooling decisions. | Yes |
-| Operation Cupboard Wind Tunnel | Completed | Cupboard cooling and environmental control | Completed cupboard cooling and environmental-control operation involving the Arduino UNO R4 WiFi fan controller; the dedicated operation record has not been recovered. | Yes |
 
 ## Future Operations
 

@@ -59,7 +59,6 @@ Completed operation pages currently present:
 | Operation DNS Shenanigans | Medium | Title identified; no dedicated page yet | DNS issues are easy to forget once the immediate problem is gone, which makes them ideal candidates for reconstruction | Collect supporting notes and document the observed behaviour and resolution |
 | Operation Environmental Reconnaissance | Medium | Referenced as a follow-on to Operation Is Reese Being Slowly Baked? | Supports seasonal monitoring and future environmental investigations | Expand the existing context into a dedicated page with the follow-on work |
 | Operation Bring Root Inside The Machine | Medium | Title identified; no dedicated page yet | Likely covers a systems-access or privilege-management topic worth preserving | Recover the surrounding evidence and create the page |
-| Operation Cupboard Wind Tunnel | Medium | Referenced in the Ethernet operation; dedicated page not recovered | Preserves a completed cupboard cooling and environmental-control operation involving the Arduino UNO R4 WiFi fan controller | Recover the surrounding evidence and create the page |
 
 ## Active / Planned Work
 
