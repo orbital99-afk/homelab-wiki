@@ -40,8 +40,7 @@ Welcome to The Library. The Library exists because Future Daniel deserves better
 
 ### Current Operations
 
-- Operation Is Reese Being Slowly Baked?
-- Operation Spinny Rust Prison Break
+For current lifecycle status, consult the [Operation Archive](/Operations/Operation-Archive). Root is no longer maintaining a second list for the Committee to forget to update.
 
 ---
 
