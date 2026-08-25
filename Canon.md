@@ -16,7 +16,7 @@ The Library uses *Person of Interest* names as shorthand for systems, services, 
 |---|---|---|
 | Reese | 2012 Mac mini running Ubuntu Server | Primary Docker and application host |
 | Fusco | Synology NAS | Storage server and media shares |
-| Bear | UPS | Power protection and UPS telemetry |
+| Bear | Eaton UPS | Power protection, battery telemetry, and the goodiest boy in the rack |
 | Carter | Uptime Kuma | Service availability and endpoint monitoring |
 | Shaw | Portainer | Docker management interface |
 | Elias | Tailscale | Private remote-access network |
@@ -32,7 +32,7 @@ The Library uses *Person of Interest* names as shorthand for systems, services, 
 - **Root** — AI assistant and suspiciously enthusiastic infrastructure gremlin.
 - **Reese** — 2012 Mac mini, primary Docker host, and aluminium crab in the cupboard.
 - **Fusco** — Synology NAS, storage muscle, and occasionally grumpy filing cabinet.
-- **Bear** — UPS and battery-powered emotional support animal.
+- **Bear** — Eaton UPS, the goodiest boy, complete with zoomies, head pats, and tummy rubs.
 - **Carter** — Uptime Kuma; the one who tells us who is dead.
 - **Shaw** — Portainer, container wrangler with trust issues.
 - **Zoe** — Homepage, the polished front desk with secrets.
