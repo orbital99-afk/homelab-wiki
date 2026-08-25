@@ -51,6 +51,7 @@ Completed operation pages currently present:
 - [Operation I Swear We Automated This](/Operations/Operation-i-swear-we-automated-this)
 - [Operation: The Thirty-Six-Hour Goal That Was Scored, Rescinded, Scored Again, and Eventually Entered Library Folklore](/Operations/Operation-the-thirty-six-hour-goal)
 - [Operation Copycat Deluge](/Seedbox/Operation-Copycat-Deluge)
+- [Operation Bring Root Inside The Machine](/Operations/Operation-bring-root-inside-the-machine)
 
 ## Needs Reconstruction
 
@@ -58,7 +59,6 @@ Completed operation pages currently present:
 |---|---|---|---|---|
 | Operation DNS Shenanigans | Medium | Title identified; no dedicated page yet | DNS issues are easy to forget once the immediate problem is gone, which makes them ideal candidates for reconstruction | Collect supporting notes and document the observed behaviour and resolution |
 | Operation Environmental Reconnaissance | Medium | Referenced as a follow-on to Operation Is Reese Being Slowly Baked? | Supports seasonal monitoring and future environmental investigations | Expand the existing context into a dedicated page with the follow-on work |
-| Operation Bring Root Inside The Machine | Medium | Title identified; no dedicated page yet | Likely covers a systems-access or privilege-management topic worth preserving | Recover the surrounding evidence and create the page |
 
 ## Active / Planned Work
 

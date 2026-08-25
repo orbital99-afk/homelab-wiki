@@ -28,6 +28,7 @@ These operations have a dedicated page or case file containing useful evidence.
 |---|---|---|---|---|
 | [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit) | Completed | Physical network and house cabling | Repurposed retired telephone Cat5, moved the main router to the garage, delivered dedicated gigabit feeds, and resolved a Wi-Fi-to-wired mDNS failure caused by IGMP Snooping. | No |
 | [Operation Cupboard Wind Tunnel](/Operations/Operation-cupboard-wind-tunnel) | Completed | Cupboard cooling and environmental control | Built and installed proportional, failsafe cupboard cooling around an Arduino UNO R4 WiFi fan controller, with temperature telemetry and later Wi-Fi reliability follow-up. | No |
+| [Operation Bring Root Inside The Machine](/Operations/Operation-bring-root-inside-the-machine) | Completed | Root Jr commissioning and deployment | Commissioned Root Jr, a Mac mini M4 Pro with 48 GB unified memory, as a local AI system and additional homelab compute platform with Tailscale integration, health tooling, and UPS monitoring. | No |
 | [Operation Copycat Deluge](/Seedbox/Operation-Copycat-Deluge) | Completed | Seedbox and media acquisition | Evaluated Deluge alongside the existing rTorrent workflow and completed category-aware export automation testing. | No |
 | [Operation Is Reese Being Slowly Baked?](/Operations/Operation-is-Reese-being-slowly-baked) | Completed | Reese and cupboard environment | Investigated Reese's thermal conditions and established ongoing environmental monitoring. Monitoring continues. | No |
 | [Operation The Fan Was Fine, Ubuntu Was Just Vibes](/Operations/Operation-the-fan-was-fine-ubuntu-was-just-vibes) | Completed | Reese thermal management | Reopened the thermal investigation after CPU temperatures exceeded 100°C, identified the missing Apple-specific fan-control layer under Ubuntu, and restored stable temperatures with macfanctld. | No |
@@ -56,7 +57,7 @@ These names survive in overview pages, Ancient Texts, or operation references, b
 | Operation SSD Rebirth | Completed | Reese storage | Recovered name for follow-on work enabled by Spinny Rust Prison Break; the surviving name indicates Reese's SSD transition. | Yes |
 | Operation Get In Loser, We're Migrating | Completed | Reese migration | Recovered historical migration operation referenced by Reese's overview and the storage operation legacy. | Yes |
 | [Operation One Does Not Simply Move Plex](/Operations/Operation-one-does-not-simply-migrate-plex) | Completed | Plex migration | Historical alias for Operation One Does Not Simply Migrate Plex; see the canonical full record. | No; see canonical record |
-| Operation Bring Root Inside The Machine | Referenced | Unknown | Recovered operation name; no reliable technical details are established. | Yes |
+
 | Operation DNS Shenanigans | Referenced | DNS and network | Recovered operation name; no reliable incident details are established. | Yes |
 
 ## Referenced But Not Yet Filed

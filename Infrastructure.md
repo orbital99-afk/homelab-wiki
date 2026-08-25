@@ -15,6 +15,7 @@ Documentation for Reese, Fusco, The Machine, networking, monitoring, and service
 ## Systems
 
 - [Reese Overview](/Infrastructure/Reese-Overview)
+- [Root Jr Overview](/Infrastructure/Root-Jr-Overview)
 - Fusco (Storage Server)
 - The Machine (Gaming / Workstation)
 - Bear (UPS)

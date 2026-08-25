@@ -23,6 +23,7 @@ The Library uses *Person of Interest* names as shorthand for systems, services, 
 | Zoe | Homepage | Homelab dashboard and service launcher |
 | The Library | Wiki.js and its documentation | The homelab's operational memory |
 | Root | ChatGPT / AI assistant / committee voice | Assistance, analysis, and opinions delivered with suspicious confidence |
+| Root Jr | Mac mini M4 Pro / local AI system | Local AI inference platform and additional homelab compute |
 | HR | YAML and configuration crimes | The place malformed indentation is sent for disciplinary review |
 
 ## The Committee Roster
@@ -36,6 +37,7 @@ The Library uses *Person of Interest* names as shorthand for systems, services, 
 - **Shaw** — Portainer, container wrangler with trust issues.
 - **Zoe** — Homepage, the polished front desk with secrets.
 - **Elias** — Tailscale and creepy van network access.
+- **Root Jr** — Mac mini M4 Pro, local AI platform, and additional homelab compute.
 - **HR** — YAML, bad config, and anything involving indentation crimes.
 - **The Library** — Wiki.js, institutional memory, and the place Future Daniel goes to avoid asking “what did we do?”
 

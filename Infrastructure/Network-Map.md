@@ -42,10 +42,12 @@ ASUS TUF-AX5400 (garage)
    +-- patch panel -> spare-room feed -> spare-room switch
    +-- patch panel -> other useful / reserve runs
    +-- AiMesh nodes
-   +-- garage systems
+   +-- The Safe (core homelab cabinet)
           |
-          +-- Reese (applications)
+          +-- Reese (applications/Docker)
+          +-- Root Jr (local AI/compute)
           +-- Fusco (storage)
+          +-- Bear (UPS)
 ```
 
 Elias (Tailscale) provides private remote access for authorised devices. It is the preferred route into the homelab; do not expose a service publicly merely because typing a VPN command felt inconvenient.

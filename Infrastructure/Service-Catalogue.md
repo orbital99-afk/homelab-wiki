@@ -16,6 +16,9 @@ For inspection, restart, and recovery procedures, see the [Runbooks](/Runbooks).
 
 | Service | Codename | Host | Purpose | Notes |
 |---|---|---|---|---|
+| root-health API | — | Root Jr | Operational health reporting and status telemetry | Port 8788; reports system state and readiness |
+| heartbeat | — | Root Jr | Continuous availability signalling | Service persistence via launchAgent |
+| UPS Guardian | — | Root Jr | UPS state monitoring and shutdown protection | Monitors Bear through Reese/NUT; automatic shutdown currently disabled (dry-run) |
 | Plex | — | Reese | Streams the media libraries stored on Fusco | Validate Fusco mounts before blaming Plex |
 | Sonarr | — | Reese | Manages television acquisition and organisation | Part of the Arr stack |
 | Radarr1080 | — | Reese | Manages 1080p film acquisition | Separate profile and library from 4K |
