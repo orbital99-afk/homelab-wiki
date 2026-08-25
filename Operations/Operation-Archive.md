@@ -66,7 +66,7 @@ These operations have useful context elsewhere in The Library but still deserve 
 
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
-| Operation Environmental Reconnaissance | Active | Reese and cupboard environment | Ongoing follow-on to the baking investigation for seasonal trends, alerting, and possible cooling decisions. | Yes |
+| Operation Environmental Reconnaissance | Referenced | Reese and cupboard environment | Named as a follow-on to the completed baking investigation for long-term monitoring, seasonal analysis, trends, alerting, and possible automated cooling. A later thermal record says the dedicated page is pending, but no independent record establishes current activity or a completed outcome; reconstruction remains required. | Yes |
 
 ## Future Operations
 

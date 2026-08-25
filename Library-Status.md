@@ -58,7 +58,7 @@ Completed operation pages currently present:
 | Operation | Priority | Evidence Available | Why It Matters | Next Action |
 |---|---|---|---|---|
 | Operation DNS Shenanigans | Medium | Title identified; no dedicated page yet | DNS issues are easy to forget once the immediate problem is gone, which makes them ideal candidates for reconstruction | Collect supporting notes and document the observed behaviour and resolution |
-| Operation Environmental Reconnaissance | Medium | Referenced as a follow-on to Operation Is Reese Being Slowly Baked? | Supports seasonal monitoring and future environmental investigations | Expand the existing context into a dedicated page with the follow-on work |
+| Operation Environmental Reconnaissance | Medium | Named as a follow-on to Operation Is Reese Being Slowly Baked?; a later thermal record says its dedicated page is pending, but no independent lifecycle record exists | The name may cover long-term monitoring and future environmental investigation, but current activity and any completed outcome are not established | Reconstruct the operation from supporting evidence before assigning a lifecycle state beyond Referenced |
 
 ## Active / Planned Work
 

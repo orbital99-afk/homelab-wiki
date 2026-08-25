@@ -23,7 +23,6 @@ Recovered fragments and uncertain details belong in the [Recovered Operations In
 
 ## Active Operations
 
-- Operation Environmental Reconnaissance
 - [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) — naming foundation documented; DNS and route rollout ongoing
 - [Operation Reception Desk](/Operations/Operation-reception-desk) — reverse-proxy architecture documented; deployment and validation refinement ongoing
 
@@ -35,7 +34,6 @@ Recovered fragments and uncertain details belong in the [Recovered Operations In
 - [Operation The Fan Was Fine, Ubuntu Was Just Vibes](/Operations/Operation-the-fan-was-fine-ubuntu-was-just-vibes)
 - [Operation The Router Has Decided Who Deserves Bandwidth](/Operations/Operation-the-router-has-decided-who-deserves-bandwidth)
 - [Operation Spinny Rust Prison Break](/Operations/Operation-spinny-rust-prison-break)
-- Operation Get In Loser, We're Migrating
 - [Operation Electrons Are A Privilege, Not A Right](/Operations/Operation-electrons-are-a-privilege-not-a-right)
 - [Operation Morning Existential Crisis Report](/Operations/Operation-morning-existential-crisis-report)
 - [Operation Creepy Van Network](/Operations/Operation-creepy-van-network) — VPN-on-Demand follow-up planned
