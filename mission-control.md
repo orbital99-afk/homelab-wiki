@@ -2,7 +2,7 @@
 title: Mission Control
 description: Generated Project Projector programme register.
 published: true
-date: 2026-08-27T06:43:58.679Z
+date: 2026-09-02T10:58:08.778Z
 tags: mission-control, project-projector, generated
 editor: markdown
 dateCreated: 2026-08-04T10:47:02.537Z
@@ -10,28 +10,31 @@ dateCreated: 2026-08-04T10:47:02.537Z
 
 # Mission Control Programme Register
 
-_Generated from `projects.yaml` on 2026-08-27._
+_Generated from `projects.yaml` on 2026-09-02._
 
 ## Programme summary
 
 - **Total projects:** 15
-- **Active:** 8
+- **Active:** 6
 - **Ready:** 1
 - **Waiting:** 1
 - **Blocked:** 0
 - **Backlog:** 1
-- **Complete:** 4
-- **Stale:** 4
+- **Complete:** 6
+- **Stale:** 7
 - **Stale threshold:** 5 days
 
 ## Needs attention
 
 ### Stale — untouched for 5+ days
 
-- **Daily Health Report** (23 days): Finish and verify history summary reporting
-- **Cabinet Version 2.0 Documentation** (23 days): Write cabinet build and commissioning operation page
-- **Caddy Reception Desk** (42 days): Continue Caddy route deployment and validate hostname-based backend routing
-- **Friendly Service Naming** (42 days): Continue friendly-name rollout and validate remaining service routes
+- **Daily Health Report** (29 days): Finish and verify history summary reporting
+- **Digital Butler Programme** (6 days): Define the first deployable Grace and Arthur experiences
+- **Project Projector** (6 days): Review stale and waiting projects during next planning session
+- **Root Jr Deployment Framework** (8 days): Deploy and commission Root Jr hardware
+- **Cabinet Version 2.0 Documentation** (29 days): Write cabinet build and commissioning operation page
+- **SSD Safari** (8 days): Finalise SSD allocation and perform the planned storage migration
+- **The Library** (8 days): Document Cabinet Version 2.0 commissioning
 
 ### Waiting
 
@@ -41,41 +44,41 @@ _Generated from `projects.yaml` on 2026-08-27._
 
 | Priority | Project | Area | Next action | Waiting on | Age | Attention |
 |---|---|---|---|---|---:|---|
-| High | Daily Health Report | Infrastructure | Finish and verify history summary reporting | — | 23 days | ⚠️ Stale |
-| High | Digital Butler Programme | Root Programme | Define the first deployable Grace and Arthur experiences | — | Today | ✅ Current |
-| High | Project Projector | Documentation | Review stale and waiting projects during next planning session | — | Today | ✅ Current |
-| High | Root Jr Deployment Framework | Root Programme | Deploy and commission Root Jr hardware | — | 2 days | ✅ Current |
-| Medium | Caddy Reception Desk | Infrastructure | Continue Caddy route deployment and validate hostname-based backend routing | — | 42 days | ⚠️ Stale |
-| Medium | Friendly Service Naming | Infrastructure | Continue friendly-name rollout and validate remaining service routes | — | 42 days | ⚠️ Stale |
-| Medium | SSD Safari | Hardware | Finalise SSD allocation and perform the planned storage migration | — | 2 days | ✅ Current |
-| Medium | The Library | Documentation | Document Cabinet Version 2.0 commissioning | — | 2 days | ✅ Current |
+| High | Daily Health Report | Infrastructure | Finish and verify history summary reporting | — | 29 days | ⚠️ Stale |
+| High | Digital Butler Programme | Root Programme | Define the first deployable Grace and Arthur experiences | — | 6 days | ⚠️ Stale |
+| High | Project Projector | Documentation | Review stale and waiting projects during next planning session | — | 6 days | ⚠️ Stale |
+| High | Root Jr Deployment Framework | Root Programme | Deploy and commission Root Jr hardware | — | 8 days | ⚠️ Stale |
+| Medium | SSD Safari | Hardware | Finalise SSD allocation and perform the planned storage migration | — | 8 days | ⚠️ Stale |
+| Medium | The Library | Documentation | Document Cabinet Version 2.0 commissioning | — | 8 days | ⚠️ Stale |
 
 ## Ready
 
 | Priority | Project | Area | Next action | Waiting on | Age | Attention |
 |---|---|---|---|---|---:|---|
-| Medium | Cabinet Version 2.0 Documentation | Documentation | Write cabinet build and commissioning operation page | — | 23 days | ⚠️ Stale |
+| Medium | Cabinet Version 2.0 Documentation | Documentation | Write cabinet build and commissioning operation page | — | 29 days | ⚠️ Stale |
 
 ## Waiting
 
 | Priority | Project | Area | Next action | Waiting on | Age | Attention |
 |---|---|---|---|---|---:|---|
-| Medium | ESP32 Mission Control I/O | Physical Systems | Identify suitable logic-level shifter and bench-test ARGB | Logic-level shifter | 23 days | ⏸ Waiting |
+| Medium | ESP32 Mission Control I/O | Physical Systems | Identify suitable logic-level shifter and bench-test ARGB | Logic-level shifter | 29 days | ⏸ Waiting |
 
 ## Backlog
 
 | Priority | Project | Area | Next action | Waiting on | Age | Attention |
 |---|---|---|---|---|---:|---|
-| Low | Danflix | Development | Resume from the current sprint and review remaining roadmap | Higher-priority infrastructure work | 28 days | 🗃️ Parked |
+| Low | Danflix | Development | Resume from the current sprint and review remaining roadmap | Higher-priority infrastructure work | 34 days | 🗃️ Parked |
 
 ## Complete
 
 | Priority | Project | Area | Next action | Waiting on | Age | Attention |
 |---|---|---|---|---|---:|---|
-| High | Root Jr Arrival Readiness | Root Programme | Deployment handoff to Root Jr Deployment Framework | — | 9 days | ✅ Complete |
-| Medium | Ethernet Everywhere | Infrastructure | Monitoring only | — | 16 days | ✅ Complete |
-| Medium | Plex Mount Reliability | Infrastructure | Monitoring only | — | 21 days | ✅ Complete |
-| Medium | UPS Network Shutdown | Infrastructure | Optional controlled outage test | — | 21 days | ✅ Complete |
+| High | Root Jr Arrival Readiness | Root Programme | Deployment handoff to Root Jr Deployment Framework | — | 15 days | ✅ Complete |
+| Medium | Caddy Reception Desk | Infrastructure | Monitoring only; resilience follow-ups are tracked separately | — | Today | ✅ Complete |
+| Medium | Ethernet Everywhere | Infrastructure | Monitoring only | — | 22 days | ✅ Complete |
+| Medium | Friendly Service Naming | Infrastructure | Monitoring only; resilience follow-ups are tracked separately | — | Today | ✅ Complete |
+| Medium | Plex Mount Reliability | Infrastructure | Monitoring only | — | 27 days | ✅ Complete |
+| Medium | UPS Network Shutdown | Infrastructure | Optional controlled outage test | — | 27 days | ✅ Complete |
 
 ## Project details
 
@@ -87,7 +90,7 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Attention:** ⚠️ Stale
 - **Next action:** Finish and verify history summary reporting
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-04 (23 days)
+- **Last touched:** 2026-08-04 (29 days)
 - **Documentation:** —
 - **Repository:** `~/health`
 - **Notes:** Daily 8am health report for Reese and the committee.
@@ -97,10 +100,10 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Operation:** Operation Mum, Dad, Don’t Panic, It’s Supposed To Talk, But Also MAGIC!!
 - **Status:** Active
 - **Priority:** High
-- **Attention:** ✅ Current
+- **Attention:** ⚠️ Stale
 - **Next action:** Define the first deployable Grace and Arthur experiences
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-27 (Today)
+- **Last touched:** 2026-08-27 (6 days)
 - **Documentation:** —
 - **Repository:** —
 - **Notes:** Build unobtrusive local AI assistants for Mum and Dad, including Grace for everyday assistance and Arthur for racing telemetry, coaching and setup guidance.
@@ -110,10 +113,10 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Operation:** Project Projector
 - **Status:** Active
 - **Priority:** High
-- **Attention:** ✅ Current
+- **Attention:** ⚠️ Stale
 - **Next action:** Review stale and waiting projects during next planning session
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-27 (Today)
+- **Last touched:** 2026-08-27 (6 days)
 - **Documentation:** —
 - **Repository:** `~/mission-control`
 - **Notes:** Project tracking, ageing, attention flags and Wiki.js publishing.
@@ -126,7 +129,7 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Attention:** ✅ Complete
 - **Next action:** Deployment handoff to Root Jr Deployment Framework
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-18 (9 days)
+- **Last touched:** 2026-08-18 (15 days)
 - **Documentation:** —
 - **Repository:** —
 - **Notes:** Root Jr arrived and hardware, network, power and deployment readiness were completed.
@@ -136,10 +139,10 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Operation:** Root Jr Deployment
 - **Status:** Active
 - **Priority:** High
-- **Attention:** ✅ Current
+- **Attention:** ⚠️ Stale
 - **Next action:** Deploy and commission Root Jr hardware
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-25 (2 days)
+- **Last touched:** 2026-08-25 (8 days)
 - **Documentation:** —
 - **Repository:** `~/root-deployment`
 - **Notes:** Reproducible deployment framework for Root Jr; clean VM commissioning tests passed.
@@ -152,7 +155,7 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Attention:** ⚠️ Stale
 - **Next action:** Write cabinet build and commissioning operation page
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-04 (23 days)
+- **Last touched:** 2026-08-04 (29 days)
 - **Documentation:** —
 - **Repository:** —
 - **Notes:** Includes Old Blue, fan controller, Fusco, Reese and Bear.
@@ -160,15 +163,15 @@ _Generated from `projects.yaml` on 2026-08-27._
 ### Caddy Reception Desk
 
 - **Operation:** Operation Reception Desk
-- **Status:** Active
+- **Status:** Complete
 - **Priority:** Medium
-- **Attention:** ⚠️ Stale
-- **Next action:** Continue Caddy route deployment and validate hostname-based backend routing
+- **Attention:** ✅ Complete
+- **Next action:** Monitoring only; resilience follow-ups are tracked separately
 - **Waiting on:** Nothing
-- **Last touched:** 2026-07-16 (42 days)
+- **Last touched:** 2026-09-02 (Today)
 - **Documentation:** https://library.reese/Operations/Operation-reception-desk
 - **Repository:** —
-- **Notes:** Establish Caddy as the service reception layer while keeping DNS, Tailscale transport and backend routing responsibilities separate.
+- **Notes:** Caddy and AdGuard now operate the service reception layer for eighteen validated routes; the retired IPP department has surrendered its keycard.
 
 ### ESP32 Mission Control I/O
 
@@ -178,7 +181,7 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Attention:** ⏸ Waiting
 - **Next action:** Identify suitable logic-level shifter and bench-test ARGB
 - **Waiting on:** Logic-level shifter
-- **Last touched:** 2026-08-04 (23 days)
+- **Last touched:** 2026-08-04 (29 days)
 - **Documentation:** —
 - **Repository:** —
 - **Notes:** Door-triggered cabinet lighting and restrained status alerts.
@@ -191,7 +194,7 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Attention:** ✅ Complete
 - **Next action:** Monitoring only
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-11 (16 days)
+- **Last touched:** 2026-08-11 (22 days)
 - **Documentation:** —
 - **Repository:** —
 - **Notes:** Installed gigabit Ethernet runs to the office and spare room, rewired the roof junction and moved the mesh node to wired backhaul.
@@ -199,15 +202,15 @@ _Generated from `projects.yaml` on 2026-08-27._
 ### Friendly Service Naming
 
 - **Operation:** Operation No More Colon Crimes
-- **Status:** Active
+- **Status:** Complete
 - **Priority:** Medium
-- **Attention:** ⚠️ Stale
-- **Next action:** Continue friendly-name rollout and validate remaining service routes
+- **Attention:** ✅ Complete
+- **Next action:** Monitoring only; resilience follow-ups are tracked separately
 - **Waiting on:** Nothing
-- **Last touched:** 2026-07-16 (42 days)
+- **Last touched:** 2026-09-02 (Today)
 - **Documentation:** https://library.reese/Operations/Operation-no-more-colon-crimes
 - **Repository:** —
-- **Notes:** Replace routine host-and-port navigation with documented DNS and reverse-proxy friendly names.
+- **Notes:** Eighteen friendly service names are deployed and validated; colons have been returned to backend duties under supervised release.
 
 ### Plex Mount Reliability
 
@@ -217,7 +220,7 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Attention:** ✅ Complete
 - **Next action:** Monitoring only
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-06 (21 days)
+- **Last touched:** 2026-08-06 (27 days)
 - **Documentation:** —
 - **Repository:** —
 - **Notes:** Prevent Plex startup failures when Fusco mounts are unavailable.
@@ -227,10 +230,10 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Operation:** Operation SSD Safari
 - **Status:** Active
 - **Priority:** Medium
-- **Attention:** ✅ Current
+- **Attention:** ⚠️ Stale
 - **Next action:** Finalise SSD allocation and perform the planned storage migration
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-25 (2 days)
+- **Last touched:** 2026-08-25 (8 days)
 - **Documentation:** —
 - **Repository:** —
 - **Notes:** Review and redistribute SSD storage between BEASTPC and Root Jr, including the candidate 1TB drive and faster replacement options.
@@ -240,10 +243,10 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Operation:** The Library
 - **Status:** Active
 - **Priority:** Medium
-- **Attention:** ✅ Current
+- **Attention:** ⚠️ Stale
 - **Next action:** Document Cabinet Version 2.0 commissioning
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-25 (2 days)
+- **Last touched:** 2026-08-25 (8 days)
 - **Documentation:** https://library.reese
 - **Repository:** —
 - **Notes:** Wiki.js operations, procedures, hardware records and canon.
@@ -256,7 +259,7 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Attention:** ✅ Complete
 - **Next action:** Optional controlled outage test
 - **Waiting on:** Nothing
-- **Last touched:** 2026-08-06 (21 days)
+- **Last touched:** 2026-08-06 (27 days)
 - **Documentation:** —
 - **Repository:** —
 - **Notes:** Reese should act as the UPS network server for Fusco.
@@ -269,7 +272,7 @@ _Generated from `projects.yaml` on 2026-08-27._
 - **Attention:** 🗃️ Parked
 - **Next action:** Resume from the current sprint and review remaining roadmap
 - **Waiting on:** Higher-priority infrastructure work
-- **Last touched:** 2026-07-30 (28 days)
+- **Last touched:** 2026-07-30 (34 days)
 - **Documentation:** —
 - **Repository:** —
 - **Notes:** Custom discovery, recommendation and request application.
