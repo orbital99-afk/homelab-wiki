@@ -2,7 +2,7 @@
 title: Operations
 description: 
 published: true
-date: 2026-07-15T05:27:58.948Z
+date: 2026-09-02T10:45:54.619Z
 tags: 
 editor: markdown
 dateCreated: 2026-06-10T11:50:05.964Z
