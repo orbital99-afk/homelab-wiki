@@ -2,10 +2,10 @@
 title: Operation Archive
 description: Central register of documented, recovered, planned, and possibly fabricated homelab operations.
 published: true
-date: 2026-07-15T00:00:00.000Z
-tags:
+date: 2026-09-02T10:47:58.971Z
+tags: 
 editor: markdown
-dateCreated: 2026-07-15T00:00:00.000Z
+dateCreated: 2026-07-15T06:39:03.354Z
 ---
 
 # Operation Archive
@@ -38,8 +38,7 @@ These operations have a dedicated page or case file containing useful evidence.
 | [Operation Electrons Are A Privilege, Not A Right](/Operations/Operation-electrons-are-a-privilege-not-a-right) | Completed | Bear and power monitoring | Connected Bear to Reese through NUT and integrated UPS health with Prometheus, Grafana, HealthMonitor, and ntfy. | No |
 | [Operation Morning Existential Crisis Report](/Operations/Operation-morning-existential-crisis-report) | Completed | HealthMonitor and daily reporting | Created the automated daily homelab health report, corrected its cron path, and added ZIP retention, email, and ntfy delivery. | No |
 | [Operation Creepy Van Network](/Operations/Operation-creepy-van-network) | Completed | Tailscale and remote access | Established secure tailnet access and MagicDNS without public exposure; VPN-on-Demand testing and broader friendly-name integration remain planned as follow-up. | No |
-| [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) | Active | Friendly service naming | Established the documented DNS-plus-reverse-proxy model for replacing routine host-and-port navigation; the foundation is complete, while implementation and validation remain active. | No |
-| [Operation Reception Desk](/Operations/Operation-reception-desk) | Active | Caddy and service routing | Established Caddy's intended reception role and separated DNS, Tailscale transport, and hostname-based backend routing; the foundation is complete, while deployment and per-route validation remain active or planned. | No |
+| [Operation No More Colon Crimes](/Operations/Operation-no-m| [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) | Completed | Friendly service naming | Deployed and validated eighteen local friendly names through AdGuard Home and Caddy; colons were returned to backend duties under supervised release. | No |n-desk) | Active | Caddy and service routing | Established Caddy's intended reception role and separated DNS, Tailscale transport, and hostname-based backend routing; the foundation is complete, while deployment and per-route validation remain active or planned. | No |
 | [Operation Fusco, Open The Damn Door](/Operations/Operation-fusco-open-the-damn-door) | Completed | Fusco storage and SMB mounts | Configured reliable CIFS mounts on Reese so Plex, the Arr stack, backups, and other services could use consistent storage paths. | No |
 | [Operation Preventative Existential Crisis](/Operations/Operation-preventative-existential-crisis) | Completed | Weekly homelab maintenance | Established the recurring review of updates, containers, storage, Bear, backups, notifications, and core service health. The operation is recurring. | No |
 | [Operation Why Is My 1080p Radarr Hoarding 4K Movies](/Operations/Operation-why-is-my-1080p-radarr-hoarding-4k-movies) | Completed | Media request routing and Radarr quality profiles | Documented the Seerr request override that routed a movie into Radarr1080 with an Ultra-HD profile and required reassignment to Radarr4K. | No |
