@@ -2,7 +2,7 @@
 title: The Library Wiki.js Runbook
 description: Operational checks and recovery guidance for The Library and its database.
 published: true
-date: 2026-07-15T00:00:00.000Z
+date: 2026-09-10T11:10:59.901Z
 tags:
 editor: markdown
 dateCreated: 2026-07-15T00:00:00.000Z
@@ -52,7 +52,7 @@ Open The Library and load several pages. Confirm edits or synchronisation behave
 
 ## Do Not Casually Delete
 
-Do not delete the PostgreSQL data, Wiki.js configuration, secrets, or Git history. Before replacing persistent data, confirm the nightly backup contents and the current GitHub state. Documentation recovery without its operational history is institutional amnesia with nicer typography.
+Do not delete the PostgreSQL data, Wiki.js configuration, secrets, or Git history. Before replacing persistent data, confirm the local snapshot and latest expected weekly off-site archive contents using the [Backups Runbook](/Runbooks/Backups) and the current GitHub state. Documentation recovery without its operational history is institutional amnesia with nicer typography.
 
 ## Related Pages
 

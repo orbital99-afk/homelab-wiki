@@ -2,7 +2,7 @@
 title: Root Jr Overview
 description: Current operational state of Root Jr, the local AI and additional compute system in the homelab.
 published: true
-date: 2026-08-25T00:00:00.000Z
+date: 2026-09-10T11:10:59.900Z
 tags: root-jr, infrastructure, ai, operations
 editor: markdown
 dateCreated: 2026-08-25T00:00:00.000Z
@@ -13,6 +13,8 @@ dateCreated: 2026-08-25T00:00:00.000Z
 ## Identity
 
 Root Jr is the homelab's dedicated local AI and experimentation system.
+
+> **Documentation reconciliation, 10 September 2026:** The current canonical commissioning record identifies health on port 8787 and the read-only Root Library API on port 8788. The port references below have been aligned with that record; no new runtime verification is claimed.
 
 ## Last verified
 
@@ -87,7 +89,7 @@ Fusco remains the storage system. Root Jr is not a storage replacement and does 
 ### root-health
 
 - root-health tooling present
-- API available on port 8788
+- API available on port 8787
 
 ### UPS Guardian
 
@@ -142,7 +144,7 @@ This overview reflects the current known state established during the 2026-08-22
 - hardware configuration
 - Tailscale connectivity
 - local AI runtime capability
-- root-health API availability on port 8788
+- root-health API availability on port 8787
 - heartbeat status reporting
 - UPS Guardian monitoring and dry-run state
 - Bear monitoring through Reese/NUT

@@ -2,7 +2,7 @@
 title: Operation Ethernet Everywhere All at Gigabit
 description: Repurpose the house telephone cabling, move the ASUS router to the garage, and deliver tested gigabit Ethernet around the house.
 published: true
-date: 2026-08-20T00:00:00.000Z
+date: 2026-09-10T11:10:59.900Z
 tags:
 editor: markdown
 dateCreated: 2026-08-20T00:00:00.000Z
@@ -22,15 +22,21 @@ dateCreated: 2026-08-20T00:00:00.000Z
 
 ## Mission Brief
 
-The plan was simple: move the main ASUS router to the garage and give the office, lounge, spare room, and other useful locations proper gigabit feeds instead of making an expanding population of devices compete for shared and improvised Ethernet connections.
+The original plan was relatively innocent: relocate the main ASUS router to the garage and improve wired connectivity to the office, lounge, spare room, and other useful locations around the house.
 
-Then somebody said, “Come to think of it, the old phone wiring might be Cat5.”
+Then somebody noticed that the retired telephone cabling might actually be Cat5.
 
-This phrase is now recognised as a dangerous escalation trigger during homelab projects.
+This discovery immediately upgraded the project from “move router” to “apparently the house has been hiding structured Ethernet infrastructure from us.”
 
-The old phone service had already been disconnected. Inspection showed that the telephone outlets were not connected by mysterious antique voice wire at all, but by Cat5 cable. Multiple runs converged at a roof-space telephone junction immediately designated **Spaghetti Junction**.
+The old telephone service had already been disconnected, and inspection showed multiple Cat5 runs converging at the roof-space telephone junction subsequently known as **Spaghetti Junction**.
 
-The house had, in effect, been concealing structured cabling while wearing a fake moustache and insisting it was only there to make phone calls.
+The objective therefore expanded to:
+
+- relocate the main router to the garage;
+- repurpose suitable telephone Cat5 runs as Ethernet;
+- provide dedicated gigabit feeds to useful rooms;
+- terminate and organise the cabling properly;
+- test every converted run rather than relying on optimism and interpretive cable unplugging.
 
 ## Systems Involved
 
@@ -46,66 +52,98 @@ The house had, in effect, been concealing structured cabling while wearing a fak
 - AiMesh nodes
 - BEASTPC
 - Reese
-- Arduino UNO R4 WiFi used by Operation Cupboard Wind Tunnel
 - Cable tester, promoted to essential investigative equipment
 - One sandwich press, deliberately left without a network interface
 
 ## Act I: Spaghetti Junction
 
-The original telephone junction in the roof space contained several Cat5 runs meeting in the traditional format known as “all the cables are here, but none of them have introduced themselves.”
+The original roof-space telephone junction contained several Cat5 cables converging in a configuration technically described as:
 
-Investigation confirmed two independent runs to the office. This was the decisive discovery:
+> “All the cables are here, but none of them have introduced themselves.”
 
-1. One office run could carry the ONT connection to the garage router's WAN port.
-2. The second could carry router LAN back to the office.
+Investigation confirmed two separate Cat5 runs between the central cabling location and the office.
 
-That made the router relocation possible without sacrificing the office's wired connection. The remaining useful Cat5 runs could then be converted from retired telephone service into house Ethernet infrastructure.
+That was the key discovery.
 
-A 12-port keystone patch panel was installed to organise the runs and allow each cable to be identified, tested, patched, or reserved without returning Spaghetti Junction to its natural state.
+One run could carry the fibre ONT connection to the ASUS router after it was moved to the garage, while the second could carry LAN connectivity back toward the office.
 
-The dining/kitchen phone line was not converted. The Committee found no operational requirement for an Ethernet-enabled sandwich press. Reese's previous audition for the role was acknowledged but did not alter the decision.
+This allowed the router to move without sacrificing the office’s wired connection.
+
+The remaining suitable telephone runs could then be repurposed as structured Ethernet.
+
+A 12-port keystone patch panel was installed so the converted and reserve runs could be identified, tested, patched, and maintained without restoring Spaghetti Junction to its previous natural habitat.
+
+The dining/kitchen telephone line was deliberately left alone.
+
+The Committee found no credible operational requirement for a network-enabled sandwich press.
+
+Reese's previous application for the position was noted and rejected.
 
 ## Act II: T568A and the Green-Pair Incident
 
-Existing and new keystones were terminated using **T568A**. There is nothing wrong with T568A provided both ends agree on what reality looks like.
+The reused cabling and new keystone terminations were wired using **T568A**.
 
-During testing, one run reported pins 1 and 2 reversed. The fault was traced to the green pair being punched incorrectly at one end. The keystone was repunched and tested again.
+T568A remains entirely capable of gigabit Ethernet provided both ends agree on which colour goes where.
 
-Final cable-tester result:
+During commissioning, one run failed cable testing because pins 1 and 2 were reversed.
+
+The fault was traced to an incorrectly punched green pair.
+
+The affected keystone was repunched and tested again.
+
+Final result:
 
 ```text
 1 2 3 4 5 6 7 8
 ```
 
-All eight conductors passed in order. Few sequences in infrastructure engineering are as emotionally satisfying.
+All eight conductors passed in sequence.
 
-The cable tester also replaced the previous run-identification procedure, which involved unplugging multiple switch cables and observing which part of the house became annoyed. This represents measurable progress in both diagnostics and domestic diplomacy.
+This remains one of the most emotionally satisfying outputs produced by any diagnostic device in the homelab.
+
+The cable tester also replaced the previous cable-identification methodology of unplugging random switch ports and observing which part of the house became annoyed.
+
+This represented substantial progress in both network engineering and domestic diplomacy.
 
 ## Act III: Ethernet Everywhere
 
-The completed physical arrangement is:
+The resulting physical topology became:
 
 ```text
 Internet
    |
   ONT
    |
-   | repurposed Cat5 run: ONT -> router WAN
+   | repurposed Cat5
+   | ONT -> router WAN
    |
-Main ASUS router (garage)
+Main ASUS router
+      Garage
    |
-   +-- patch panel -> office feed -> office gigabit switch
-   +-- patch panel -> lounge feed -> lounge gigabit switch
-   +-- patch panel -> spare-room feed -> spare-room gigabit switch
-   +-- patch panel -> other useful or reserve runs
-   +-- AiMesh nodes
+   +-- patch panel -> office -> Office Switch
+   |
+   +-- patch panel -> lounge -> Lounge Switch
+   |
+   +-- patch panel -> spare room -> Spare Room Switch
+   |
+   +-- patch panel -> other useful / reserve runs
+   |
+   +-- AiMesh
 ```
 
-The main ASUS router now lives in the garage. One repurposed structured cable run carries the ONT connection to its WAN port. Router LAN feeds the house cabling through the patch-panel arrangement.
+The main ASUS router was successfully relocated to the garage.
 
-The office, lounge, and spare room each have a dedicated gigabit feed and a small local gigabit switch for device distribution. The retired AIRPHO AR-GS105 5-port switch was retrieved from storage and returned to active duty, vindicating the long-standing policy of keeping hardware that might one day become useful again.
+A repurposed Cat5 run carries the ONT connection to the router WAN side, while LAN connectivity is distributed back through the structured cabling and patch-panel arrangement.
 
-AiMesh remains in service. One node was moved to the office after the router relocation so wireless coverage could adapt to the new topology while the important stationary devices stopped fighting over ad-hoc Ethernet arrangements.
+The office, lounge, and spare room each gained dedicated gigabit connectivity with local switching for their respective devices.
+
+The previously retired AIRPHO AR-GS105 5-port gigabit switch was recalled from storage and returned to active service, once again validating the long-standing infrastructure policy of:
+
+> Never throw out perfectly functional networking hardware because Future Daniel may suddenly need it.
+
+AiMesh remained in service for wireless coverage.
+
+One mesh node was subsequently repositioned to the office to better suit the new physical network layout.
 
 ## Commissioning Results
 
@@ -119,25 +157,29 @@ AiMesh remains in service. One node was moved to the office after the router rel
 | Auto-negotiation | On |
 | Link detected | Yes |
 
+Reese successfully negotiated full-duplex gigabit Ethernet.
+
 ### Reese to Router Latency
 
-The router at `192.168.50.1` returned:
+Testing against the router at `192.168.50.1` showed:
 
 - 0% packet loss
-- approximately 0.67 ms average latency during the test
+- approximately 0.67 ms average latency during commissioning
 
 ### BEASTPC to Reese Throughput
 
-`iperf3` commissioning tests produced:
+`iperf3` testing produced approximately:
 
 | Direction | Sender | Receiver | Retransmissions |
 |---|---:|---:|---:|
-| Forward | approximately 820 Mbps | approximately 818 Mbps | — |
-| Reverse | approximately 855 Mbps | approximately 848 Mbps | 0 reported by sender |
+| Forward | 820 Mbps | 818 Mbps | — |
+| Reverse | 855 Mbps | 848 Mbps | 0 reported by sender |
+
+The wired path was therefore behaving as expected for gigabit Ethernet under real-world conditions.
 
 ### BEASTPC Internet Performance
 
-The post-migration internet Speedtest recorded:
+Post-migration internet testing recorded approximately:
 
 | Metric | Result |
 |---|---:|
@@ -145,93 +187,122 @@ The post-migration internet Speedtest recorded:
 | Download | 942.37 Mbps |
 | Upload | 519.17 Mbps |
 
-Daniel's formal commissioning assessment was entered into the record:
+Daniel's formal commissioning assessment was:
 
 > “I'm not complaining at that.”
 
-## Side Investigation: The R4 Chooses the Wrong Radio
+## Follow-up Network Investigation: The R4 Chooses the Wrong Radio
 
-Operation Cupboard Wind Tunnel's Arduino UNO R4 WiFi exposed two additional network issues after the topology changed.
+After Ethernet Everywhere was completed, the changed network topology exposed a separate wireless issue involving the Arduino UNO R4 WiFi used by **Operation Cupboard Wind Tunnel**.
 
-First, the R4 remained attached to a weaker AiMesh radio at roughly -75 to -76 dBm. A temporary diagnostic firmware build added active Wi-Fi scanning and found three radios advertising `ASUS_C024_2.4G`:
+The Arduino was **not part of the Ethernet installation**.
 
-| BSSID | Approximate RSSI | Identification |
-|---|---:|---|
-| `04:42:1A:7D:36:C0` | -61 dBm | Garage router |
-| `04:42:1A:64:18:E1` | -71 dBm | AiMesh radio |
-| `04:42:1A:64:18:D1` | -75 dBm | AiMesh radio |
+It merely wandered into the post-operation investigation because apparently no infrastructure project is permitted to finish quietly.
 
-The R4 was subsequently bound to the garage router, the strongest observed radio at its location.
+The R4 was found attached to a relatively weak AiMesh radio at approximately -75 to -76 dBm despite a stronger access point being available.
 
-The active scan endpoint was removed from production firmware because Wi-Fi scanning could disrupt the R4's association. Production firmware retained passive reporting of the current BSSID and RSSI, which provides useful evidence without asking the device to momentarily wander off and inspect the neighbourhood.
+Temporary diagnostic firmware was used to inspect the radios advertising the relevant 2.4 GHz SSID.
 
-## Side Investigation: Which ASUS Checkbox Is Eating mDNS?
+The garage router produced the strongest observed signal at the Arduino's location.
 
-The second issue was more theatrical.
+The R4 was therefore associated with the garage router instead.
 
-While connected over Ethernet, BEASTPC could:
+Active Wi-Fi scanning was removed from the production firmware after testing because the scan itself could temporarily disturb the Arduino's existing wireless association.
 
-- ping the R4 at `192.168.50.200`
-- use `curl` to reach the R4 HTTP API
+Production telemetry retained passive BSSID and RSSI reporting, providing useful diagnostics without asking the controller to wander around inspecting the neighbourhood.
 
-Arduino IDE could **not**, however, discover the R4's OTA network port. Simply enabling Wi-Fi on BEASTPC caused the OTA device to appear immediately.
+## Follow-up Network Investigation: Which ASUS Checkbox Is Eating mDNS?
 
-This established an important distinction: unicast IP connectivity was healthy, but multicast discovery across the Wi-Fi-to-wired path was not.
+The topology change also helped expose a separate Wi-Fi-to-wired multicast discovery problem.
 
-The investigation proceeded as follows:
+BEASTPC could successfully reach the Arduino by normal IP networking.
 
-1. The Windows Ethernet profile was checked and changed from Public to Private. Discovery still failed.
-2. Tailscale was ruled out.
-3. Arduino `mdns-discovery` 1.1.0 was tested directly. It correctly accepted `HELLO` and `START_SYNC`, but saw no R4 while BEASTPC was Ethernet-only.
-4. ASUS 2.4 GHz Wireless Professional settings were inspected. AP Isolation was disabled and IGMP Snooping was enabled.
-5. IGMP Snooping was temporarily disabled.
-6. Arduino IDE immediately discovered:
+From Ethernet it could:
 
-```text
-Arduino UNO R4 WiFi on 192.168.50.200
-```
+- ping the R4;
+- access the Arduino HTTP API;
+- communicate using ordinary unicast traffic.
 
-The conclusion was that ASUS IGMP Snooping was interfering with the local Wi-Fi-to-wired mDNS discovery path in this topology. It was left disabled after successful testing.
+Arduino IDE nevertheless failed to discover the R4's OTA network service.
 
-After approximately 942 Mbps networking had worked perfectly, the final boss was a tiny multicast packet trying to tell a wired computer that an Arduino existed.
+Enabling Wi-Fi on BEASTPC caused the Arduino to appear.
+
+That distinction was important.
+
+Normal IP connectivity was working.
+
+**Multicast discovery between the wireless and wired portions of the network was not.**
+
+Investigation ruled out several possibilities before attention turned to the ASUS wireless configuration.
+
+AP Isolation was already disabled.
+
+ASUS **IGMP Snooping** was enabled.
+
+IGMP Snooping was temporarily disabled and Arduino OTA discovery immediately began working across the Wi-Fi-to-Ethernet path.
+
+The evidence therefore pointed to IGMP Snooping interfering with local mDNS discovery in this particular topology.
+
+It remained disabled after successful testing.
+
+Thus, after approximately 942 Mbps internet networking worked perfectly, the final networking adversary turned out to be a tiny multicast packet attempting to inform a wired computer that an Arduino existed.
+
+As tradition requires.
 
 ## Outcome
 
-- The main ASUS router was moved to the garage.
-- A repurposed Cat5 run now carries ONT traffic to router WAN.
-- Router LAN now feeds structured Ethernet around the house.
-- The office, lounge, and spare room each have dedicated gigabit service and local switching.
-- Other useful and reserve runs are organised at a 12-port keystone patch panel.
-- AiMesh continues to provide wireless coverage, with one node relocated to the office.
-- All eight conductors of the repaired run passed cable testing in order.
-- Reese negotiated a full-duplex gigabit link.
-- Wired LAN and internet performance met commissioning expectations.
-- The R4 was moved from a weak AiMesh association to the garage router.
-- The Wi-Fi-to-wired Arduino OTA discovery failure was traced to ASUS IGMP Snooping, which remains disabled.
+Operation Ethernet Everywhere successfully delivered:
 
-The house now has proper wired gigabit distribution instead of an informal Ethernet sharing arrangement governed by cable scarcity, switch proximity, and who unplugged what last.
+- the ASUS router relocated to the garage;
+- the fibre ONT connected to the relocated router using repurposed Cat5;
+- router LAN distributed through the existing house cabling;
+- dedicated gigabit feeds to the office, lounge, and spare room;
+- local gigabit switching where required;
+- a 12-port keystone patch panel organising converted and reserve runs;
+- continued AiMesh wireless coverage;
+- verified eight-conductor Ethernet terminations;
+- full-duplex gigabit negotiation on Reese;
+- strong LAN throughput;
+- near-gigabit internet download performance.
+
+The house therefore moved from an increasingly improvised Ethernet arrangement to proper wired gigabit distribution.
+
+A later follow-up investigation involving the Arduino UNO R4 WiFi from Operation Cupboard Wind Tunnel revealed two network-side effects associated with the changed topology: poor AiMesh association and broken Wi-Fi-to-wired mDNS discovery.
+
+Those issues were diagnosed separately.
+
+The R4 was moved to the stronger garage router association, and ASUS IGMP Snooping was disabled after testing demonstrated that it was interfering with mDNS discovery.
+
+For the avoidance of future Library confusion:
+
+> **The Arduino participated in post-operation network troubleshooting. It did not install Ethernet, terminate Cat5, pull cable, punch keystones, move the router, or otherwise assist with Operation Ethernet Everywhere.**
+
+The defendant is acquitted.
 
 ## Casualties
 
 - One incorrectly punched green pair
 - The telephone career of several Cat5 cables
 - Spaghetti Junction's plausible deniability
-- ASUS IGMP Snooping
+- ASUS IGMP Snooping, during the subsequent mDNS investigation
 - The idea that this was merely a router relocation
 - Reese's outstanding application to become a sandwich press
 
 ## Lessons for Future Daniel
 
-- Old telephone wiring may secretly be Ethernet wearing a fake moustache.
-- T568A is fine as long as both ends agree.
-- A cable tester is invaluable for both fault-finding and identifying runs.
-- Keeping a spare gigabit switch eventually pays off.
-- `1 2 3 4 5 6 7 8` is an extremely satisfying sequence.
-- A successful ping and HTTP request do not prove multicast discovery works.
-- IGMP Snooping can behave badly with mDNS in some network arrangements.
-- Active Wi-Fi scanning can disrupt an embedded device's current association; prefer passive reporting in production when it is sufficient.
-- “Come to think of it...” is a dangerous phrase during homelab projects.
+- Old telephone cabling may secretly be Ethernet wearing a fake moustache.
+- T568A works perfectly well when both ends agree.
+- A cable tester is invaluable for fault-finding and cable identification.
+- Keeping spare gigabit networking hardware eventually pays off.
+- `1 2 3 4 5 6 7 8` remains an exceptionally satisfying sequence.
+- A successful ping does not prove multicast discovery is healthy.
+- mDNS behaviour can be affected by wireless multicast configuration.
+- ASUS IGMP Snooping can interfere with discovery in some network arrangements.
+- Active Wi-Fi scans may disrupt an embedded device's existing association.
+- Passive telemetry is preferable where it provides enough diagnostic evidence.
+- “Come to think of it...” remains a dangerous phrase during homelab projects.
 - The sandwich press still does not require Ethernet.
+- An Arduino troubleshooting a network after installation does not mean the Arduino installed the network.
 
 ## Committee Findings
 
@@ -241,7 +312,7 @@ The house now has proper wired gigabit distribution instead of an informal Ether
 
 ### Finch
 
-> “You installed a patch panel, converted the phone system, deployed three switches, repunched a keystone, changed the mesh, modified Arduino firmware, and interrogated multicast.”
+> “You installed a patch panel, converted the phone system, deployed three switches, repunched a keystone, changed the mesh, and somehow ended up interrogating multicast afterwards.”
 
 ### Root
 
@@ -255,22 +326,33 @@ The house now has proper wired gigabit distribution instead of an informal Ether
 
 > “The large packets were innocent. Check which ASUS checkbox is eating mDNS.”
 
+### Arduino UNO R4 WiFi
+
+> “For the record, I did not pull the cables.”
+
+Motion carried unanimously.
+
 ## Final Verdict
 
-Operation Ethernet Everywhere All at Gigabit was declared complete after the Committee confirmed:
+**Operation Ethernet Everywhere All at Gigabit: COMPLETED.**
 
-- gigabit link negotiation
-- low-latency router access
-- strong host-to-host throughput
-- near-gigabit internet download performance
-- correct eight-conductor termination
-- functional Wi-Fi-to-wired mDNS discovery after the IGMP Snooping change
+The primary operation was accepted after successful verification of:
+
+- gigabit Ethernet negotiation;
+- low-latency router connectivity;
+- strong host-to-host throughput;
+- near-gigabit internet performance;
+- correct eight-conductor cable termination;
+- stable structured distribution through the repurposed house cabling.
+
+Subsequent Arduino networking investigations are retained here because they were consequences discovered after the topology changed, but they are explicitly classified as **follow-up network troubleshooting**, not part of the physical Ethernet deployment.
 
 **Threat Level Blue Cable has been reduced to Threat Level Neatly Labelled Patch Lead.**
 
 ## Related Documentation
 
 - [Network Map](/Infrastructure/Network-Map)
+- [Operation Cupboard Wind Tunnel](/Operations/Operation-cupboard-wind-tunnel)
 - [Operation Is Reese Being Slowly Baked?](/Operations/Operation-is-Reese-being-slowly-baked)
 - [Operation The Router Has Decided Who Deserves Bandwidth](/Operations/Operation-the-router-has-decided-who-deserves-bandwidth)
 - [Operation Archive](/Operations/Operation-Archive)
@@ -281,4 +363,4 @@ Operation Ethernet Everywhere All at Gigabit was declared complete after the Com
 
 ### Guardians of the Gigabit
 
-Featuring AdGuard, VLANs, and networking decisions nobody technically needed to make.
+Featuring AdGuard, VLANs, multicast packets, and networking decisions nobody technically needed to make.

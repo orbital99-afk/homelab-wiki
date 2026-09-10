@@ -2,7 +2,7 @@
 title: Service Catalogue
 description: Practical catalogue of homelab services, locations, purposes, and access notes.
 published: true
-date: 2026-07-15T00:00:00.000Z
+date: 2026-09-10T11:10:59.900Z
 tags:
 editor: markdown
 dateCreated: 2026-07-15T00:00:00.000Z
@@ -16,7 +16,8 @@ For inspection, restart, and recovery procedures, see the [Runbooks](/Runbooks).
 
 | Service | Codename | Host | Purpose | Notes |
 |---|---|---|---|---|
-| root-health API | — | Root Jr | Operational health reporting and status telemetry | Port 8788; reports system state and readiness |
+| root-health API | — | Root Jr | Operational health reporting and status telemetry | Port 8787 per the canonical Root Jr commissioning record; reports system state and readiness |
+| Root Library API | — | Root Jr | Read-only Library access | Port 8788 per the canonical Root Jr commissioning record; separate from health reporting |
 | heartbeat | — | Root Jr | Continuous availability signalling | Service persistence via launchAgent |
 | UPS Guardian | — | Root Jr | UPS state monitoring and shutdown protection | Monitors Bear through Reese/NUT; automatic shutdown currently disabled (dry-run) |
 | Plex | — | Reese | Streams the media libraries stored on Fusco | Validate Fusco mounts before blaming Plex |
