@@ -2,7 +2,7 @@
 title: Saturday Maintenance Runbook
 description: Weekly checklist for keeping Reese and the wider homelab healthy.
 published: true
-date: 2026-07-15T00:00:00.000Z
+date: 2026-09-10T09:57:39.197Z
 tags:
 editor: markdown
 dateCreated: 2026-07-15T00:00:00.000Z
@@ -52,7 +52,9 @@ If a check fails, stop improvising and use the relevant [Runbook](/Runbooks).
 
 ## Backups — Can We Survive Reese Becoming Modern Art?
 
-- [ ] Confirm the nightly `/opt/docker` rclone backup completed successfully.
+- [ ] Check fresh local snapshots and their `SNAPSHOT_COMPLETE` markers; verify the local scheduler if freshness is uncertain.
+- [ ] Check the latest expected Sunday off-site archive and successful upload in `/home/swankypants/backup.log`, using the [Backups Runbook](/Runbooks/Backups). The verified schedule is Sunday 02:00 Pacific/Auckland; a Saturday review checks the preceding Sunday.
+- [ ] Review archive coverage and capacity; retention currently reports excess archives without deleting them.
 - [ ] Confirm recent Daily HealthMonitor report zips are rotating correctly.
 - [ ] Periodically inspect backup contents and perform a test restore.
 

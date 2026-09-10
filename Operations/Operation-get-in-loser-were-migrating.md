@@ -2,7 +2,7 @@
 title: Operation Get In Loser, We're Migrating
 description: Evidence-labelled reconstruction stub for a completed Reese migration operation.
 published: true
-date: 2026-09-10T00:00:00.000Z
+date: 2026-09-10T09:57:39.196Z
 tags:
 editor: markdown
 dateCreated: 2026-09-10T00:00:00.000Z
@@ -14,7 +14,7 @@ dateCreated: 2026-09-10T00:00:00.000Z
 
 ## Status
 
-Completed — reconstructed from surviving references.
+Historically recorded as completed — reconstruction incomplete; independent validation unrecovered.
 
 ## Operation Date
 

@@ -2,7 +2,7 @@
 title: Operations
 description: 
 published: true
-date: 2026-07-15T05:27:58.948Z
+date: 2026-09-10T09:57:39.196Z
 tags: 
 editor: markdown
 dateCreated: 2026-06-10T11:50:05.964Z
@@ -10,7 +10,7 @@ dateCreated: 2026-06-10T11:50:05.964Z
 
 # Operations
 
-Navigation for completed and ongoing homelab operations. The [Operation Archive](/Operations/Operation-Archive) is the authoritative lifecycle register and source of truth for operation status and section placement.
+Navigation for completed and ongoing homelab operations. The [Operation Archive](/Operations/Operation-Archive) is the central lifecycle register. Reconcile its entries using current evidence first, then the canonical technical operation page, then the archive, then secondary indexes such as this page.
 
 For the full register—including recovered names, future missions, and matters of disputed committee provenance—see the [Operation Archive](/Operations/Operation-Archive).
 
@@ -29,7 +29,9 @@ Recovered fragments and uncertain details belong in the [Recovered Operations In
 ## Completed Operations
 
 - [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit) — converted retired telephone Cat5 into tested structured gigabit distribution
-- [Operation One Does Not Simply Move Plex](/Operations/Operation-one-does-not-simply-migrate-plex) — historical alias for the canonical record
+- [Operation Cupboard Wind Tunnel](/Operations/Operation-cupboard-wind-tunnel) — proportional, failsafe cupboard cooling installed
+- [Operation Bring Root Inside The Machine](/Operations/Operation-bring-root-inside-the-machine) — Root Jr commissioned
+- [Operation Copycat Deluge](/Seedbox/Operation-Copycat-Deluge) — evaluation and export automation completed
 - [Operation is Reese being slowly baked?](/Operations/Operation-is-Reese-being-slowly-baked)
 - [Operation The Fan Was Fine, Ubuntu Was Just Vibes](/Operations/Operation-the-fan-was-fine-ubuntu-was-just-vibes)
 - [Operation The Router Has Decided Who Deserves Bandwidth](/Operations/Operation-the-router-has-decided-who-deserves-bandwidth)
@@ -41,9 +43,16 @@ Recovered fragments and uncertain details belong in the [Recovered Operations In
 - [Operation Preventative Existential Crisis](/Operations/Operation-preventative-existential-crisis) — recurring weekly maintenance
 - [Operation Build The Library](/Operations/Build-the-library)
 - [Operation Why Is My 1080p Radarr Hoarding 4K Movies](/Operations/Operation-why-is-my-1080p-radarr-hoarding-4k-movies)
-- [Operation One Does Not Simply Migrate Plex](/Operations/Operation-one-does-not-simply-migrate-plex)
+- [Operation One Does Not Simply Migrate Plex](/Operations/Operation-one-does-not-simply-migrate-plex) — also known as Operation One Does Not Simply Move Plex; one operation
 - [Operation I Swear We Automated This](/Operations/Operation-i-swear-we-automated-this)
 - [Operation: The Thirty-Six-Hour Goal That Was Scored, Rescinded, Scored Again, and Eventually Entered Library Folklore](/Operations/Operation-the-thirty-six-hour-goal)
+
+## Reconstructed Records
+
+Historically recorded as completed; original procedures, dates, and independent validation remain unrecovered.
+
+- [Operation SSD Rebirth](/Operations/Operation-ssd-rebirth)
+- [Operation Get In Loser, We're Migrating](/Operations/Operation-get-in-loser-were-migrating)
 
 ---
 

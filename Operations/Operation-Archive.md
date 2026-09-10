@@ -2,7 +2,7 @@
 title: Operation Archive
 description: Central register of documented, recovered, planned, and possibly fabricated homelab operations.
 published: true
-date: 2026-07-15T00:00:00.000Z
+date: 2026-09-10T09:57:39.196Z
 tags:
 editor: markdown
 dateCreated: 2026-07-15T00:00:00.000Z
@@ -10,7 +10,7 @@ dateCreated: 2026-07-15T00:00:00.000Z
 
 # Operation Archive
 
-The Operation Archive is the authoritative lifecycle register for missions undertaken, proposed, remembered, or confidently mentioned by somebody who then failed to write the page. Use this page as the source of truth for an operation's lifecycle status and section placement.
+The Operation Archive is the central lifecycle register for missions undertaken, proposed, remembered, or confidently mentioned by somebody who then failed to write the page. Reconcile conflicts using **reality/current evidence > canonical technical operation page > Operation Archive > secondary indexes**. Update this register when stronger evidence establishes a different status; an old register entry must not override that evidence.
 
 > **Archive note:** Some entries were recovered from memory and old chat fragments. Treat them as leads until properly filed.
 
@@ -18,7 +18,7 @@ The Operation Archive is the authoritative lifecycle register for missions under
 
 Newly recovered fragments belong in the [Recovered Operations Inbox](/Operations/Recovered-Operations-Inbox). When enough evidence exists to create a dedicated record, start with the [Operation Template](/Operations/Templates/Operation-Template).
 
-Statuses describe the evidence currently held by The Library, not necessarily the state of every underlying service. Where the archive knows only a name, it says so. Root has been asked not to improvise the missing incident report. Operation pages provide the technical and historical record; they do not replace the lifecycle register.
+Statuses describe the evidence currently held by The Library, not necessarily the state of every underlying service. Where the archive knows only a name, it says so. Root has been asked not to improvise the missing incident report. Operation pages provide the technical and historical evidence used to maintain this register. A reconstruction that merely repeats an archive entry is not independent confirmation of that entry.
 
 ## Documented Operations
 
@@ -50,15 +50,17 @@ These operations have a dedicated page or case file containing useful evidence.
 
 ## Recovered From Memory
 
-These names survive in overview pages, Ancient Texts, or operation references, but their dedicated records have not yet been recovered.
+These names survive in overview pages, Ancient Texts, or operation references. The linked stubs preserve historically recorded completion, but original dates, procedures, and independent validation remain unrecovered. A stub existing does not mean reconstruction is finished.
 
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
 | [Operation SSD Rebirth](/Operations/Operation-ssd-rebirth) | Completed | Reese storage | Reconstructed evidence stub for follow-on work enabled by Spinny Rust Prison Break; exact dates and procedure remain unrecovered. | No |
 | [Operation Get In Loser, We're Migrating](/Operations/Operation-get-in-loser-were-migrating) | Completed | Reese migration | Reconstructed evidence stub for the historical Reese migration; exact scope, dates, and procedure remain unrecovered. | No |
-| [Operation One Does Not Simply Move Plex](/Operations/Operation-one-does-not-simply-migrate-plex) | Completed | Plex migration | Historical alias for Operation One Does Not Simply Migrate Plex; see the canonical full record. | No; see canonical record |
-
 | Operation DNS Shenanigans | Referenced | DNS and network | Recovered operation name; no reliable incident details are established. | Yes |
+
+## Historical Aliases
+
+- **Operation One Does Not Simply Move Plex** is an alias of [Operation One Does Not Simply Migrate Plex](/Operations/Operation-one-does-not-simply-migrate-plex). Count the canonical operation once.
 
 ## Referenced But Not Yet Filed
 
@@ -75,7 +77,7 @@ These are candidates from the Future Projects desk. Finch has not necessarily si
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
 | Future Plex Migration | Planned | Plex and media services | Proposed plan for the next Plex migration before any service or path is moved. | Yes, when approved |
-| Smart Cupboard Cooling | Planned | Reese and cupboard environment | Proposed investigation of cooling or airflow automation using collected environmental evidence. | Yes, when approved |
+| Smart Cupboard Cooling | Planned | Reese and cupboard environment | Proposed expansion of the proportional, failsafe cooling and telemetry already installed by Operation Cupboard Wind Tunnel; define additional control, coverage, or seasonal-analysis work before approval. | Yes, when approved |
 | Local AI Expansion | Planned | Local compute and assistance | Proposed evaluation of additional local AI capability without pretending Reese has infinite resources. | Yes, when approved |
 | Additional Monitoring | Planned | Monitoring | Proposed extension of useful coverage where a clear signal, response, and owner exist. More graphs alone do not constitute preparedness. | Yes, when approved |
 
