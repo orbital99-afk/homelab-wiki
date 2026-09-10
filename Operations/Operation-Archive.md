@@ -54,8 +54,8 @@ These names survive in overview pages, Ancient Texts, or operation references, b
 
 | Operation | Status | System / Area | Summary | Needs Page? |
 |---|---|---|---|---|
-| Operation SSD Rebirth | Completed | Reese storage | Recovered name for follow-on work enabled by Spinny Rust Prison Break; the surviving name indicates Reese's SSD transition. | Yes |
-| Operation Get In Loser, We're Migrating | Completed | Reese migration | Recovered historical migration operation referenced by Reese's overview and the storage operation legacy. | Yes |
+| [Operation SSD Rebirth](/Operations/Operation-ssd-rebirth) | Completed | Reese storage | Reconstructed evidence stub for follow-on work enabled by Spinny Rust Prison Break; exact dates and procedure remain unrecovered. | No |
+| [Operation Get In Loser, We're Migrating](/Operations/Operation-get-in-loser-were-migrating) | Completed | Reese migration | Reconstructed evidence stub for the historical Reese migration; exact scope, dates, and procedure remain unrecovered. | No |
 | [Operation One Does Not Simply Move Plex](/Operations/Operation-one-does-not-simply-migrate-plex) | Completed | Plex migration | Historical alias for Operation One Does Not Simply Migrate Plex; see the canonical full record. | No; see canonical record |
 
 | Operation DNS Shenanigans | Referenced | DNS and network | Recovered operation name; no reliable incident details are established. | Yes |
