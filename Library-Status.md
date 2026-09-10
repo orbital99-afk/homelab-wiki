@@ -31,14 +31,12 @@ The project is no longer merely accumulating pages. It is also preserving the di
 
 ## Documented Operations
 
-### Active Operations
-
-- [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) — architecture foundation complete; DNS, routing, and validation ongoing
-- [Operation Reception Desk](/Operations/Operation-reception-desk) — architecture foundation complete; deployment and route validation remain active or planned
-
 ### Completed Operations
 
 Completed operation pages currently present:
+
+- [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) — local naming rollout completed; resilience follow-up separate
+- [Operation Reception Desk](/Operations/Operation-reception-desk) — deployed local routes validated on 2 September 2026
 
 - [Operation Cupboard Wind Tunnel](/Operations/Operation-cupboard-wind-tunnel)
 - [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit)

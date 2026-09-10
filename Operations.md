@@ -1,9 +1,9 @@
 ---
 title: Operations
-description: 
+description:
 published: true
 date: 2026-09-10T09:57:39.196Z
-tags: 
+tags:
 editor: markdown
 dateCreated: 2026-06-10T11:50:05.964Z
 ---
@@ -21,12 +21,10 @@ Recovered fragments and uncertain details belong in the [Recovered Operations In
 - [Saturday Maintenance Runbook](/Operations/Saturday-Maintenance-Runbook)
 - [Disaster Recovery: Reese Dies](/Operations/Disaster-Recovery-Reese-Dies)
 
-## Active Operations
-
-- [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) — naming foundation documented; DNS and route rollout ongoing
-- [Operation Reception Desk](/Operations/Operation-reception-desk) — reverse-proxy architecture documented; deployment and validation refinement ongoing
-
 ## Completed Operations
+
+- [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) — local naming rollout completed; resilience follow-up separate
+- [Operation Reception Desk](/Operations/Operation-reception-desk) — deployed local routes validated on 2 September 2026
 
 - [Operation Ethernet Everywhere All at Gigabit](/Operations/Operation-ethernet-everywhere-all-at-gigabit) — converted retired telephone Cat5 into tested structured gigabit distribution
 - [Operation Cupboard Wind Tunnel](/Operations/Operation-cupboard-wind-tunnel) — proportional, failsafe cupboard cooling installed
