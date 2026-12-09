@@ -23,6 +23,8 @@ Recovered fragments and uncertain details belong in the [Recovered Operations In
 
 ## Completed Operations
 
+- [Operation Beast Goes Nighty Night](/Operations/Operation-beast-goes-nighty-night) — queue-aware idle sleep, backup wake, and manual Wake-on-LAN validated
+
 - [Operation No More Colon Crimes](/Operations/Operation-no-more-colon-crimes) — local naming rollout completed; resilience follow-up separate
 - [Operation Reception Desk](/Operations/Operation-reception-desk) — deployed local routes validated on 2 September 2026
 
